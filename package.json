@@ -1,0 +1,23 @@
+{
+  "name": "salas-votacao",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Salas de votação síncrona em tempo real (estilo premiação ao vivo)",
+  "workspaces": [
+    "packages/shared",
+    "apps/server",
+    "apps/client"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run dev -w apps/server & npm run dev -w apps/client",
+    "build": "npm run build -w apps/server && npm run build -w apps/client",
+    "build:server": "npm run build -w apps/server",
+    "build:client": "npm run build -w apps/client",
+    "start": "npm run start -w apps/server",
+    "test": "npm run test -w packages/shared && npm run test -w apps/server && npm run test -w apps/client",
+    "typecheck": "npm run typecheck -w packages/shared && npm run typecheck -w apps/server && npm run typecheck -w apps/client"
+  }
+}
