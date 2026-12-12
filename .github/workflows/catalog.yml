@@ -1,9 +1,16 @@
 # Atualiza o catálogo oficial a partir da Wikipedia e abre um PR com o resultado.
-# Rode em: GitHub → Actions → "Atualizar catálogo" → Run workflow.
+# Roda sozinho todo ano (veja "schedule") ou na mão: GitHub → Actions → "Atualizar catálogo" → Run workflow.
+# Depois do merge do PR, o Render faz o deploy e o servidor passa a oferecer o evento.
 # Requer: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
 name: Atualizar catálogo
 
 on:
+  # Datas aproximadas (UTC). Rodar de novo é seguro: IDs são preservados e o PR é atualizado.
+  schedule:
+    - cron: "0 12 25 11 *" # TGA: indicados (fim de novembro)
+    - cron: "0 12 15 12 *" # TGA: depois da cerimônia (correções)
+    - cron: "0 12 30 1 *"  # Oscar: indicados (fim de janeiro)
+    - cron: "0 12 20 3 *"  # Oscar: depois da cerimônia (correções)
   workflow_dispatch:
     inputs:
       award:
@@ -34,14 +41,31 @@ jobs:
           cache: npm
       - run: pip install -r tools/crawler/requirements.txt pytest
       - run: python -m pytest -q tools/crawler/tests
-      - run: python tools/crawler/crawler.py ${{ inputs.award }} ${{ inputs.year }}
+      - name: Escolher premiação e ano
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          IN_AWARD: ${{ inputs.award }}
+          IN_YEAR: ${{ inputs.year }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            case "$IN_AWARD" in tga|oscar) ;; *) echo "premiação inválida"; exit 1;; esac
+            case "$IN_YEAR" in 19[0-9][0-9]|20[0-9][0-9]) ;; *) echo "ano inválido"; exit 1;; esac
+            echo "award=$IN_AWARD" >> "$GITHUB_OUTPUT"
+            echo "year=$IN_YEAR" >> "$GITHUB_OUTPUT"
+          else
+            month=$(date -u +%m)
+            if [ "$month" = "11" ] || [ "$month" = "12" ]; then echo "award=tga" >> "$GITHUB_OUTPUT"; else echo "award=oscar" >> "$GITHUB_OUTPUT"; fi
+            echo "year=$(date -u +%Y)" >> "$GITHUB_OUTPUT"
+          fi
+      - run: python tools/crawler/crawler.py ${{ steps.pick.outputs.award }} ${{ steps.pick.outputs.year }}
       - run: npm ci
       - run: npm run catalog:validate
       - uses: peter-evans/create-pull-request@v7
         with:
-          branch: catalogo/${{ inputs.award }}-${{ inputs.year }}
-          commit-message: "catálogo: ${{ inputs.award }} ${{ inputs.year }} (Wikipedia)"
-          title: "Catálogo: ${{ inputs.award }} ${{ inputs.year }}"
+          branch: catalogo/${{ steps.pick.outputs.award }}-${{ steps.pick.outputs.year }}
+          commit-message: "catálogo: ${{ steps.pick.outputs.award }} ${{ steps.pick.outputs.year }} (Wikipedia)"
+          title: "Catálogo: ${{ steps.pick.outputs.award }} ${{ steps.pick.outputs.year }}"
           body: |
             Gerado automaticamente por `tools/crawler/crawler.py` a partir da Wikipedia e validado com o schema do app.
             Confira os nomes e os indicados antes do merge.

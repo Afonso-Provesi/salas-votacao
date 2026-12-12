@@ -27,6 +27,11 @@ npm run crawler:test         # testes do parser
 
 A saída vai para `packages/shared/catalog/<id>.json`, e o servidor carrega todos os arquivos dessa pasta no boot.
 
+**Atualização anual automática:** o workflow roda sozinho no fim de novembro e em meados de dezembro (TGA)
+e no fim de janeiro e fim de março (Oscar). Cada execução abre ou atualiza um PR; depois do merge, o Render faz o deploy e
+o evento aparece no app. O servidor **não** roda o crawler: no plano free o disco é apagado a cada deploy/reinício,
+então o catálogo vive no repositório.
+
 **Pelo GitHub, sem instalar nada:** vá em *Actions → Atualizar catálogo → Run workflow*, escolha a premiação e o ano.
 O workflow roda o crawler, valida e abre um PR com o JSON. Antes da primeira vez, ative
 *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*.
