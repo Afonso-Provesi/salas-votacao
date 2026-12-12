@@ -3,7 +3,7 @@
 # (Socket.IO) na mesma URL. Não é preciso configurar nenhuma URL ou variável.
 services:
   - type: web
-    name: salas-votacao
+    name: salas-votacao-app
     runtime: node
     plan: free
     buildCommand: npm ci --include=dev && npm run build

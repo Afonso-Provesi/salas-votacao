@@ -44,7 +44,7 @@ Variáveis de ambiente: veja `apps/server/.env.example` e `apps/client/.env.exam
 O servidor entrega o site e o tempo real na mesma URL, então **não é preciso configurar nenhuma URL ou variável**.
 
 1. Em [dashboard.render.com](https://dashboard.render.com), clique em **New → Blueprint**, conecte o GitHub e escolha este repositório.
-2. Confirme. O Render lê o `render.yaml`, faz o build e publica em `https://salas-votacao.onrender.com`
+2. Confirme. O Render lê o `render.yaml`, faz o build e publica em `https://salas-votacao-app.onrender.com`
    (ou um nome parecido, se esse já existir). Essa é a URL que você manda para os amigos.
 
 A cada push na `main`, o Render faz o deploy de novo sozinho.
