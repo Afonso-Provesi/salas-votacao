@@ -13,6 +13,9 @@ export interface Config {
   sweepIntervalMs: number;
   maxConnPerIp: number;
   logLevel: "debug" | "info" | "warn" | "error";
+  /** Serve o build do cliente (apps/client/dist) no mesmo servidor. */
+  serveClient: boolean;
+  staticDir: string | undefined;
 }
 
 type Env = Record<string, string | undefined>;
@@ -55,6 +58,8 @@ export function loadConfig(env: Env = process.env): Config {
     maxRooms: int(env, "MAX_ROOMS", LIMITS.ROOMS_MAX, 1),
     sweepIntervalMs: int(env, "SWEEP_INTERVAL_MS", 5000, 100),
     maxConnPerIp: int(env, "MAX_CONN_PER_IP", 30, 1),
+    serveClient: bool(env, "SERVE_CLIENT", true),
+    staticDir: env.STATIC_DIR?.trim() || undefined,
     logLevel: (["debug", "info", "warn", "error"].includes(level) ? level : "info") as Config["logLevel"],
   };
 }

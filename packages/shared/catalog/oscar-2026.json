@@ -1,0 +1,1113 @@
+{
+  "schema_version": 1,
+  "id": "oscar-2026",
+  "event_version": 1,
+  "name": "Oscar",
+  "edition": "2026",
+  "description": "Indicados ao Oscar 2026 (98ª cerimônia do Academy Awards).",
+  "locale": "en",
+  "official": true,
+  "categories": [
+    {
+      "id": "best-picture",
+      "name": "Best Picture",
+      "aliases": [
+        "Melhor Filme",
+        "Filme"
+      ],
+      "order": 0,
+      "nominees": [
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Adam Somner (posth.), Sara Murphy, and Paul Thomas Anderson, producers",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "bugonia",
+          "name": "Bugonia",
+          "subtitle": "Ed Guiney, Andrew Lowe, Yorgos Lanthimos, Emma Stone, and Lars Knudsen, producers",
+          "aliases": []
+        },
+        {
+          "id": "f1",
+          "name": "F1",
+          "subtitle": "Chad Oman, Brad Pitt, Dede Gardner, Jeremy Kleiner, Joseph Kosinski, and Jerry Bruckheimer, producers",
+          "aliases": []
+        },
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Guillermo del Toro, J. Miles Dale, and Scott Stuber, producers",
+          "aliases": []
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Liza Marshall, Pippa Harris, Nicolas Gonda, Steven Spielberg, and Sam Mendes, producers",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Eli Bush, Ronald Bronstein, Josh Safdie, Anthony Katagas, and Timothée Chalamet, producers",
+          "aliases": []
+        },
+        {
+          "id": "the-secret-agent",
+          "name": "The Secret Agent",
+          "subtitle": "Emilie Lesclaux, producer",
+          "aliases": [
+            "TSA"
+          ]
+        },
+        {
+          "id": "sentimental-value",
+          "name": "Sentimental Value",
+          "subtitle": "Maria Ekerhovd and Andrea Berentsen Ottmar, producers",
+          "aliases": []
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Zinzi Coogler, Sev Ohanian, and Ryan Coogler, producers",
+          "aliases": []
+        },
+        {
+          "id": "train-dreams",
+          "name": "Train Dreams",
+          "subtitle": "Marissa McMahon, Teddy Schwarzman, Will Janowitz, Ashley Schlaifer, and Michael Heimler, producers",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-directing",
+      "name": "Best Directing",
+      "aliases": [
+        "Melhor Direção",
+        "Diretor"
+      ],
+      "order": 1,
+      "nominees": [
+        {
+          "id": "paul-thomas-anderson",
+          "name": "Paul Thomas Anderson",
+          "subtitle": "One Battle After Another",
+          "aliases": [
+            "PTA"
+          ]
+        },
+        {
+          "id": "chloe-zhao",
+          "name": "Chloé Zhao",
+          "subtitle": "Hamnet",
+          "aliases": []
+        },
+        {
+          "id": "josh-safdie",
+          "name": "Josh Safdie",
+          "subtitle": "Marty Supreme",
+          "aliases": []
+        },
+        {
+          "id": "joachim-trier",
+          "name": "Joachim Trier",
+          "subtitle": "Sentimental Value",
+          "aliases": []
+        },
+        {
+          "id": "ryan-coogler",
+          "name": "Ryan Coogler",
+          "subtitle": "Sinners",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-actor-in-a-leading-role",
+      "name": "Best Actor in a Leading Role",
+      "aliases": [
+        "Melhor Ator",
+        "Ator"
+      ],
+      "order": 2,
+      "nominees": [
+        {
+          "id": "michael-b-jordan",
+          "name": "Michael B. Jordan",
+          "subtitle": "Sinners as Elijah \"Smoke\" Moore / Elias \"Stack\" Moore",
+          "aliases": [
+            "MBJ"
+          ]
+        },
+        {
+          "id": "timothee-chalamet",
+          "name": "Timothée Chalamet",
+          "subtitle": "Marty Supreme as Marty Mauser",
+          "aliases": []
+        },
+        {
+          "id": "leonardo-dicaprio",
+          "name": "Leonardo DiCaprio",
+          "subtitle": "One Battle After Another as Bob Ferguson",
+          "aliases": []
+        },
+        {
+          "id": "ethan-hawke",
+          "name": "Ethan Hawke",
+          "subtitle": "Blue Moon as Lorenz Hart",
+          "aliases": []
+        },
+        {
+          "id": "wagner-moura",
+          "name": "Wagner Moura",
+          "subtitle": "The Secret Agent as Armando Solimões / Marcelo Alves / Fernando Solimões",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-actress-in-a-leading-role",
+      "name": "Best Actress in a Leading Role",
+      "aliases": [
+        "Melhor Atriz",
+        "Atriz"
+      ],
+      "order": 3,
+      "nominees": [
+        {
+          "id": "jessie-buckley",
+          "name": "Jessie Buckley",
+          "subtitle": "Hamnet as Agnes Shakespeare",
+          "aliases": []
+        },
+        {
+          "id": "rose-byrne",
+          "name": "Rose Byrne",
+          "subtitle": "If I Had Legs I'd Kick You as Linda",
+          "aliases": []
+        },
+        {
+          "id": "kate-hudson",
+          "name": "Kate Hudson",
+          "subtitle": "Song Sung Blue as Claire Sardina",
+          "aliases": []
+        },
+        {
+          "id": "renate-reinsve",
+          "name": "Renate Reinsve",
+          "subtitle": "Sentimental Value as Nora Borg",
+          "aliases": []
+        },
+        {
+          "id": "emma-stone",
+          "name": "Emma Stone",
+          "subtitle": "Bugonia as Michelle Fuller",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-actor-in-a-supporting-role",
+      "name": "Best Actor in a Supporting Role",
+      "aliases": [
+        "Melhor Ator Coadjuvante",
+        "Ator Coadjuvante"
+      ],
+      "order": 4,
+      "nominees": [
+        {
+          "id": "sean-penn",
+          "name": "Sean Penn",
+          "subtitle": "One Battle After Another as Col. Steven J. Lockjaw",
+          "aliases": []
+        },
+        {
+          "id": "benicio-del-toro",
+          "name": "Benicio del Toro",
+          "subtitle": "One Battle After Another as Sensei Sergio St. Carlos",
+          "aliases": []
+        },
+        {
+          "id": "jacob-elordi",
+          "name": "Jacob Elordi",
+          "subtitle": "Frankenstein as The Creature",
+          "aliases": []
+        },
+        {
+          "id": "delroy-lindo",
+          "name": "Delroy Lindo",
+          "subtitle": "Sinners as Delta Slim",
+          "aliases": []
+        },
+        {
+          "id": "stellan-skarsgard",
+          "name": "Stellan Skarsgård",
+          "subtitle": "Sentimental Value as Gustav Borg",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-actress-in-a-supporting-role",
+      "name": "Best Actress in a Supporting Role",
+      "aliases": [
+        "Melhor Atriz Coadjuvante",
+        "Atriz Coadjuvante"
+      ],
+      "order": 5,
+      "nominees": [
+        {
+          "id": "amy-madigan",
+          "name": "Amy Madigan",
+          "subtitle": "Weapons as Aunt Gladys",
+          "aliases": []
+        },
+        {
+          "id": "elle-fanning",
+          "name": "Elle Fanning",
+          "subtitle": "Sentimental Value as Rachel Kemp",
+          "aliases": []
+        },
+        {
+          "id": "inga-ibsdotter-lilleaas",
+          "name": "Inga Ibsdotter Lilleaas",
+          "subtitle": "Sentimental Value as Agnes Borg Pettersen",
+          "aliases": [
+            "IIL"
+          ]
+        },
+        {
+          "id": "wunmi-mosaku",
+          "name": "Wunmi Mosaku",
+          "subtitle": "Sinners as Annie",
+          "aliases": []
+        },
+        {
+          "id": "teyana-taylor",
+          "name": "Teyana Taylor",
+          "subtitle": "One Battle After Another as Perfidia Beverly Hills",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-writing-original-screenplay",
+      "name": "Best Writing (Original Screenplay)",
+      "aliases": [
+        "Melhor Roteiro Original",
+        "Roteiro Original"
+      ],
+      "order": 6,
+      "nominees": [
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Ryan Coogler",
+          "aliases": []
+        },
+        {
+          "id": "blue-moon",
+          "name": "Blue Moon",
+          "subtitle": "Robert Kaplow",
+          "aliases": []
+        },
+        {
+          "id": "it-was-just-an-accident",
+          "name": "It Was Just an Accident",
+          "subtitle": "Jafar Panahi; in collaboration with Nader Saïvar, Shadmehr Rastin, and Mehdi Mahmoudian",
+          "aliases": [
+            "IWJA"
+          ]
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Ronald Bronstein and Josh Safdie",
+          "aliases": []
+        },
+        {
+          "id": "sentimental-value",
+          "name": "Sentimental Value",
+          "subtitle": "Eskil Vogt and Joachim Trier",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-writing-adapted-screenplay",
+      "name": "Best Writing (Adapted Screenplay)",
+      "aliases": [
+        "Melhor Roteiro Adaptado",
+        "Roteiro Adaptado"
+      ],
+      "order": 7,
+      "nominees": [
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Paul Thomas Anderson; based on the novel Vineland by Thomas Pynchon",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "bugonia",
+          "name": "Bugonia",
+          "subtitle": "Will Tracy; based on the film Save the Green Planet! by Jang Joon-hwan",
+          "aliases": []
+        },
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Guillermo del Toro; based on the novel by Mary Shelley",
+          "aliases": []
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Chloé Zhao and Maggie O'Farrell; based on the novel by Maggie O'Farrell",
+          "aliases": []
+        },
+        {
+          "id": "train-dreams",
+          "name": "Train Dreams",
+          "subtitle": "Clint Bentley and Greg Kwedar; based on the novella by Denis Johnson",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-animated-feature-film",
+      "name": "Best Animated Feature Film",
+      "aliases": [
+        "Melhor Animação",
+        "Animação"
+      ],
+      "order": 8,
+      "nominees": [
+        {
+          "id": "kpop-demon-hunters",
+          "name": "KPop Demon Hunters",
+          "subtitle": "Maggie Kang, Chris Appelhans, and Michelle L.M. Wong",
+          "aliases": [
+            "KDH"
+          ]
+        },
+        {
+          "id": "arco",
+          "name": "Arco",
+          "subtitle": "Ugo Bienvenu, Félix de Givry , Sophie Mas, and Natalie Portman",
+          "aliases": []
+        },
+        {
+          "id": "elio",
+          "name": "Elio",
+          "subtitle": "Madeline Sharafian, Domee Shi, Adrian Molina, and Mary Alice Drumm",
+          "aliases": []
+        },
+        {
+          "id": "little-amelie-or-the-character-of-rain",
+          "name": "Little Amélie or the Character of Rain",
+          "subtitle": "Maïlys Vallade, Liane-Cho Han, Nidia Santiago, and Henri Magalon",
+          "aliases": [
+            "LACR"
+          ]
+        },
+        {
+          "id": "zootopia-2",
+          "name": "Zootopia 2",
+          "subtitle": "Jared Bush, Byron Howard, and Yvett Merino",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-international-feature-film",
+      "name": "Best International Feature Film",
+      "aliases": [
+        "Melhor Filme Internacional",
+        "Filme Estrangeiro",
+        "Internacional"
+      ],
+      "order": 9,
+      "nominees": [
+        {
+          "id": "sentimental-value",
+          "name": "Sentimental Value",
+          "subtitle": "Norway — in Norwegian, Swedish, and English — directed by Joachim Trier",
+          "aliases": []
+        },
+        {
+          "id": "it-was-just-an-accident",
+          "name": "It Was Just an Accident",
+          "subtitle": "France — in Persian and Azerbaijani — directed by Jafar Panahi",
+          "aliases": [
+            "IWJA"
+          ]
+        },
+        {
+          "id": "the-secret-agent",
+          "name": "The Secret Agent",
+          "subtitle": "Brazil — in Portuguese and German — directed by Kleber Mendonça Filho",
+          "aliases": [
+            "TSA"
+          ]
+        },
+        {
+          "id": "sirat",
+          "name": "Sirāt",
+          "subtitle": "Spain — in Spanish, French, and Arabic — directed by Oliver Laxe",
+          "aliases": []
+        },
+        {
+          "id": "the-voice-of-hind-rajab",
+          "name": "The Voice of Hind Rajab",
+          "subtitle": "Tunisia — in Arabic — directed by Kaouther Ben Hania",
+          "aliases": [
+            "TVHR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-documentary-feature-film",
+      "name": "Best Documentary Feature Film",
+      "aliases": [
+        "Melhor Documentário",
+        "Documentário"
+      ],
+      "order": 10,
+      "nominees": [
+        {
+          "id": "mr-nobody-against-putin",
+          "name": "Mr Nobody Against Putin",
+          "subtitle": "David Borenstein, Pavel Talankin, Helle Faber, and Alžběta Karásková",
+          "aliases": [
+            "MNAP"
+          ]
+        },
+        {
+          "id": "the-alabama-solution",
+          "name": "The Alabama Solution",
+          "subtitle": "Andrew Jarecki and Charlotte Kaufman",
+          "aliases": [
+            "TAS"
+          ]
+        },
+        {
+          "id": "come-see-me-in-the-good-light",
+          "name": "Come See Me in the Good Light",
+          "subtitle": "Ryan White, Jessica Hargrave, Tig Notaro, and Stef Willen",
+          "aliases": [
+            "CSMGL"
+          ]
+        },
+        {
+          "id": "cutting-through-rocks",
+          "name": "Cutting Through Rocks",
+          "subtitle": "Sara Khaki and Mohammadreza Eyni",
+          "aliases": [
+            "CTR"
+          ]
+        },
+        {
+          "id": "the-perfect-neighbor",
+          "name": "The Perfect Neighbor",
+          "subtitle": "Geeta Gandbhir, Alisa Payne, Nikon Kwantu, and Sam Bisbee",
+          "aliases": [
+            "TPN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-documentary-short-film",
+      "name": "Best Documentary Short Film",
+      "aliases": [
+        "Melhor Documentário em Curta-Metragem"
+      ],
+      "order": 11,
+      "nominees": [
+        {
+          "id": "all-the-empty-rooms",
+          "name": "All the Empty Rooms",
+          "subtitle": "Joshua Seftel and Conall Jones",
+          "aliases": [
+            "AER"
+          ]
+        },
+        {
+          "id": "armed-only-with-a-camera-the-life-and-death-of-brent-renaud",
+          "name": "Armed Only with a Camera: The Life and Death of Brent Renaud",
+          "subtitle": "Craig Renaud and Juan Arredondo",
+          "aliases": [
+            "The Life and Death of Brent Renaud",
+            "AOC"
+          ]
+        },
+        {
+          "id": "were-and-are-gone",
+          "name": "Were and Are Gone",
+          "subtitle": "Children No More: — Hilla Medalia and Sheila Nevins",
+          "aliases": [
+            "WAG"
+          ]
+        },
+        {
+          "id": "the-devil-is-busy",
+          "name": "The Devil Is Busy",
+          "subtitle": "Christalyn Hampton and Geeta Gandbhir",
+          "aliases": [
+            "TDIB"
+          ]
+        },
+        {
+          "id": "perfectly-a-strangeness",
+          "name": "Perfectly a Strangeness",
+          "subtitle": "Alison McAlpine",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-live-action-short-film",
+      "name": "Best Live Action Short Film",
+      "aliases": [
+        "Melhor Curta-Metragem",
+        "Curta"
+      ],
+      "order": 12,
+      "nominees": [
+        {
+          "id": "the-singers",
+          "name": "The Singers",
+          "subtitle": "Sam A. Davis and Jack Piatt",
+          "aliases": []
+        },
+        {
+          "id": "two-people-exchanging-saliva",
+          "name": "Two People Exchanging Saliva",
+          "subtitle": "Alexandre Singh and Natalie Musteata",
+          "aliases": [
+            "TPES"
+          ]
+        },
+        {
+          "id": "butcher-s-stain",
+          "name": "Butcher's Stain",
+          "subtitle": "Meyer Levinson-Blount and Oron Caspi",
+          "aliases": []
+        },
+        {
+          "id": "a-friend-of-dorothy",
+          "name": "A Friend of Dorothy",
+          "subtitle": "Lee Knight and James Dean",
+          "aliases": [
+            "AFD"
+          ]
+        },
+        {
+          "id": "jane-austen-s-period-drama",
+          "name": "Jane Austen's Period Drama",
+          "subtitle": "Julia Aks and Steve Pinder",
+          "aliases": [
+            "JAPD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-animated-short-film",
+      "name": "Best Animated Short Film",
+      "aliases": [
+        "Melhor Curta de Animação"
+      ],
+      "order": 13,
+      "nominees": [
+        {
+          "id": "the-girl-who-cried-pearls",
+          "name": "The Girl Who Cried Pearls",
+          "subtitle": "Chris Lavis and Maciek Szczerbowski",
+          "aliases": [
+            "TGWCP"
+          ]
+        },
+        {
+          "id": "butterfly",
+          "name": "Butterfly",
+          "subtitle": "Florence Miailhe and Ron Dyens",
+          "aliases": []
+        },
+        {
+          "id": "forevergreen",
+          "name": "Forevergreen",
+          "subtitle": "Nathan Engelhardt and Jeremy Spears",
+          "aliases": []
+        },
+        {
+          "id": "retirement-plan",
+          "name": "Retirement Plan",
+          "subtitle": "John Kelly and Andrew Freedman",
+          "aliases": []
+        },
+        {
+          "id": "the-three-sisters",
+          "name": "The Three Sisters",
+          "subtitle": "Konstantin Bronzit",
+          "aliases": [
+            "TTS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-music-original-score",
+      "name": "Best Music (Original Score)",
+      "aliases": [
+        "Melhor Trilha Sonora Original",
+        "Trilha"
+      ],
+      "order": 14,
+      "nominees": [
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Ludwig Göransson",
+          "aliases": []
+        },
+        {
+          "id": "bugonia",
+          "name": "Bugonia",
+          "subtitle": "Jerskin Fendrix",
+          "aliases": []
+        },
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Alexandre Desplat",
+          "aliases": []
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Max Richter",
+          "aliases": []
+        },
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Jonny Greenwood",
+          "aliases": [
+            "OBAA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-music-original-song",
+      "name": "Best Music (Original Song)",
+      "aliases": [
+        "Melhor Canção Original",
+        "Canção"
+      ],
+      "order": 15,
+      "nominees": [
+        {
+          "id": "golden",
+          "name": "Golden",
+          "subtitle": "KPop Demon Hunters — Music and lyrics by Ejae, Mark Sonnenblick, Joong Gyu Kwak , Yu Han Lee , Hee Dong Nam, Jeong Hoon…",
+          "aliases": []
+        },
+        {
+          "id": "dear-me",
+          "name": "Dear Me",
+          "subtitle": "Diane Warren: Relentless — Music and lyrics by Diane Warren",
+          "aliases": []
+        },
+        {
+          "id": "i-lied-to-you",
+          "name": "I Lied to You",
+          "subtitle": "Sinners — Music and lyrics by Raphael Saadiq and Ludwig Göransson",
+          "aliases": [
+            "ILY"
+          ]
+        },
+        {
+          "id": "sweet-dreams-of-joy",
+          "name": "Sweet Dreams of Joy",
+          "subtitle": "Viva Verdi! — Music and lyrics by Nicholas Pike",
+          "aliases": [
+            "SDJ"
+          ]
+        },
+        {
+          "id": "train-dreams",
+          "name": "Train Dreams",
+          "subtitle": "Train Dreams — Music by Nick Cave and Bryce Dessner; lyrics by Nick Cave",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-sound",
+      "name": "Best Sound",
+      "aliases": [
+        "Melhor Som",
+        "Som"
+      ],
+      "order": 16,
+      "nominees": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "subtitle": "Gareth John, Al Nelson, Gwendolyn Yates Whittle, Gary A. Rizzo, and Juan Peralta",
+          "aliases": []
+        },
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Greg Chapman, Nathan Robitaille, Nelson Ferreira, Christian Cooke, and Brad Zoern",
+          "aliases": []
+        },
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "José Antonio García, Christopher Scarabosio, and Tony Villaflor",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Chris Welcker, Benjamin A. Burtt, Felipe Pacheco, Brandon Proctor, and Steve Boeddeker",
+          "aliases": []
+        },
+        {
+          "id": "sirat",
+          "name": "Sirāt",
+          "subtitle": "Amanda Villavieja, Laia Casanovas, and Yasmina Praderas",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-casting",
+      "name": "Best Casting",
+      "aliases": [
+        "Melhor Elenco",
+        "Elenco",
+        "Escolha de Elenco"
+      ],
+      "order": 17,
+      "nominees": [
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Cassandra Kulukundis",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Nina Gold",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Jennifer Venditti",
+          "aliases": []
+        },
+        {
+          "id": "the-secret-agent",
+          "name": "The Secret Agent",
+          "subtitle": "Gabriel Domingues",
+          "aliases": [
+            "TSA"
+          ]
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Francine Maisler",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-production-design",
+      "name": "Best Production Design",
+      "aliases": [
+        "Melhor Design de Produção",
+        "Direção de Arte"
+      ],
+      "order": 18,
+      "nominees": [
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Production Design: Tamara Deverell; Set Decoration: Shane Vieau",
+          "aliases": []
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Production Design: Fiona Crombie; Set Decoration: Alice Felton",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Production Design: Jack Fisk; Set Decoration: Adam Willis",
+          "aliases": []
+        },
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Production Design: Florencia Martin; Set Decoration: Anthony Carlino",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Production Design: Hannah Beachler; Set Decoration: Monique Champagne",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-cinematography",
+      "name": "Best Cinematography",
+      "aliases": [
+        "Melhor Fotografia",
+        "Fotografia"
+      ],
+      "order": 19,
+      "nominees": [
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Autumn Durald Arkapaw",
+          "aliases": []
+        },
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Dan Laustsen",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Darius Khondji",
+          "aliases": []
+        },
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Michael Bauman",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "train-dreams",
+          "name": "Train Dreams",
+          "subtitle": "Adolpho Veloso",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-makeup-and-hairstyling",
+      "name": "Best Makeup and Hairstyling",
+      "aliases": [
+        "Melhor Maquiagem e Penteado",
+        "Maquiagem"
+      ],
+      "order": 20,
+      "nominees": [
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Mike Hill, Jordan Samuel, and Cliona Furey",
+          "aliases": []
+        },
+        {
+          "id": "kokuho",
+          "name": "Kokuho",
+          "subtitle": "Kyoko Toyokawa, Naomi Hibino, and Tadashi Nishimatsu",
+          "aliases": []
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Ken Diaz, Mike Fontaine, and Shunika Terry",
+          "aliases": []
+        },
+        {
+          "id": "the-smashing-machine",
+          "name": "The Smashing Machine",
+          "subtitle": "Kazu Hiro, Glen Griffin, and Bjoern Rehbein",
+          "aliases": [
+            "TSM"
+          ]
+        },
+        {
+          "id": "the-ugly-stepsister",
+          "name": "The Ugly Stepsister",
+          "subtitle": "Thomas Foldberg and Anne Cathrine Sauerberg",
+          "aliases": [
+            "TUS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-costume-design",
+      "name": "Best Costume Design",
+      "aliases": [
+        "Melhor Figurino",
+        "Figurino"
+      ],
+      "order": 21,
+      "nominees": [
+        {
+          "id": "frankenstein",
+          "name": "Frankenstein",
+          "subtitle": "Kate Hawley",
+          "aliases": []
+        },
+        {
+          "id": "avatar-fire-and-ash",
+          "name": "Avatar: Fire and Ash",
+          "subtitle": "Deborah L. Scott",
+          "aliases": [
+            "Fire and Ash",
+            "Avatar"
+          ]
+        },
+        {
+          "id": "hamnet",
+          "name": "Hamnet",
+          "subtitle": "Malgosia Turzanska",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Miyako Bellizzi",
+          "aliases": []
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Ruth E. Carter",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-film-editing",
+      "name": "Best Film Editing",
+      "aliases": [
+        "Melhor Montagem",
+        "Edição",
+        "Montagem"
+      ],
+      "order": 22,
+      "nominees": [
+        {
+          "id": "one-battle-after-another",
+          "name": "One Battle After Another",
+          "subtitle": "Andy Jurgensen",
+          "aliases": [
+            "OBAA"
+          ]
+        },
+        {
+          "id": "f1",
+          "name": "F1",
+          "subtitle": "Stephen Mirrione",
+          "aliases": []
+        },
+        {
+          "id": "marty-supreme",
+          "name": "Marty Supreme",
+          "subtitle": "Ronald Bronstein and Josh Safdie",
+          "aliases": []
+        },
+        {
+          "id": "sentimental-value",
+          "name": "Sentimental Value",
+          "subtitle": "Olivier Bugge Coutté",
+          "aliases": []
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Michael P. Shawver",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "best-visual-effects",
+      "name": "Best Visual Effects",
+      "aliases": [
+        "Melhores Efeitos Visuais",
+        "Efeitos Visuais",
+        "VFX"
+      ],
+      "order": 23,
+      "nominees": [
+        {
+          "id": "avatar-fire-and-ash",
+          "name": "Avatar: Fire and Ash",
+          "subtitle": "Joe Letteri, Richard Baneham, Eric Saindon, and Daniel Barrett",
+          "aliases": [
+            "Fire and Ash",
+            "Avatar"
+          ]
+        },
+        {
+          "id": "f1",
+          "name": "F1",
+          "subtitle": "Ryan Tudhope, Nicolas Chevallier, Robert Harrington, and Keith Dawson",
+          "aliases": []
+        },
+        {
+          "id": "jurassic-world-rebirth",
+          "name": "Jurassic World Rebirth",
+          "subtitle": "David Vickery, Stephen Aplin, Charmaine Chan, and Neil Corbould",
+          "aliases": [
+            "JWR"
+          ]
+        },
+        {
+          "id": "the-lost-bus",
+          "name": "The Lost Bus",
+          "subtitle": "Charlie Noble, David Zaretti, Russell Bowen, and Brandon K. McLaughlin",
+          "aliases": [
+            "TLB"
+          ]
+        },
+        {
+          "id": "sinners",
+          "name": "Sinners",
+          "subtitle": "Michael Ralla, Espen Nordahl, Guido Wolter, and Donnie Dean",
+          "aliases": []
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,8 @@ Um host cria a sala e compartilha o código; os amigos entram e votam pelo celul
 a apresentação em qualquer ordem: foca uma categoria, revela os votos (os avatares aparecem sobre os indicados) e marca o vencedor.
 No final aparece o placar de acertos.
 
-- **Catálogo oficial:** The Game Awards 2026 completo (31 categorias), em `packages/shared/catalog/`.
+- **Catálogo oficial:** The Game Awards 2026 (31 categorias) e Oscar 2026 (24 categorias), em `packages/shared/catalog/`.
+- **Crawler em Python:** gera novos eventos a partir da Wikipedia, pelo terminal ou pelo GitHub Actions. Veja [tools/crawler](tools/crawler/README.md).
 - **Eventos personalizados:** editor no app, com import/export em JSON.
 - **Cédulas portáteis:** exporte seus votos e importe depois, com relatório de compatibilidade (total, parcial ou inválida).
 - **Busca fuzzy do host:** encontra categorias por nome, apelido (ex.: "goty", "trilha") ou indicado.
@@ -20,7 +21,8 @@ A arquitetura, as decisões e os riscos estão em **[docs/ARQUITETURA.md](docs/A
 packages/shared   contratos: schemas zod, protocolo Socket.IO, reducer de deltas, matching de cédulas, catálogo JSON
 apps/server       Node + Socket.IO (estado em memória)
 apps/client       React + Vite (site estático)
-render.yaml       blueprint do Render (2 serviços)
+tools/crawler     crawler Python (Wikipedia → JSON de evento)
+render.yaml       blueprint do Render (1 serviço)
 ```
 
 ## Rodando localmente
@@ -39,10 +41,14 @@ Variáveis de ambiente: veja `apps/server/.env.example` e `apps/client/.env.exam
 
 ## Deploy no Render
 
-1. No Render, use **New → Blueprint** e aponte para este repositório (ele lê o `render.yaml`).
-2. Depois do primeiro deploy, configure:
-   - `CLIENT_ORIGIN` no serviço **salas-votacao-server** = URL do site estático;
-   - `VITE_SERVER_URL` no site **salas-votacao** = URL do servidor. Em seguida, rode um *Manual Deploy* do site.
-3. No plano free, o servidor hiberna depois de ~15 min sem uso. O app mostra "Acordando o servidor…" e a primeira conexão
-   leva até ~1 min. **Em dia de evento**, abra a sala alguns minutos antes e evite fazer deploy, porque reiniciar encerra as salas
-   (o estado fica só em memória).
+O servidor entrega o site e o tempo real na mesma URL, então **não é preciso configurar nenhuma URL ou variável**.
+
+1. Em [dashboard.render.com](https://dashboard.render.com), clique em **New → Blueprint**, conecte o GitHub e escolha este repositório.
+2. Confirme. O Render lê o `render.yaml`, faz o build e publica em `https://salas-votacao.onrender.com`
+   (ou um nome parecido, se esse já existir). Essa é a URL que você manda para os amigos.
+
+A cada push na `main`, o Render faz o deploy de novo sozinho.
+
+No plano free, o servidor hiberna depois de ~15 min sem uso, e o primeiro acesso leva até ~1 min para carregar.
+**Em dia de evento**, abra a sala alguns minutos antes e evite fazer deploy, porque reiniciar encerra as salas
+(o estado fica só em memória).

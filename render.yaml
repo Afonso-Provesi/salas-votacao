@@ -1,17 +1,12 @@
 # Blueprint do Render: https://render.com/docs/blueprint-spec
-# Cria dois serviços a partir deste repositório:
-#   1) servidor Node (HTTP + Socket.IO, estado em memória)
-#   2) site estático do cliente (React/Vite)
-# Depois do primeiro deploy, preencha as variáveis marcadas com sync:false no painel:
-#   - CLIENT_ORIGIN no servidor  = URL do site estático (ex.: https://salas-votacao.onrender.com)
-#   - VITE_SERVER_URL no cliente = URL do servidor (ex.: https://salas-votacao-server.onrender.com)
-#   e faça "Manual Deploy" do cliente (VITE_* entra no build).
+# Um único serviço: o servidor Node entrega o site (apps/client/dist) e o tempo real
+# (Socket.IO) na mesma URL. Não é preciso configurar nenhuma URL ou variável.
 services:
   - type: web
-    name: salas-votacao-server
+    name: salas-votacao
     runtime: node
     plan: free
-    buildCommand: npm ci --include=dev && npm run build:server
+    buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /health
     autoDeploy: true
@@ -22,34 +17,3 @@ services:
         value: production
       - key: TRUST_PROXY
         value: "true"
-      - key: CLIENT_ORIGIN
-        sync: false
-
-  - type: web
-    name: salas-votacao
-    runtime: static
-    buildCommand: npm ci --include=dev && npm run build:client
-    staticPublishPath: apps/client/dist
-    autoDeploy: true
-    envVars:
-      - key: NODE_VERSION
-        value: "22"
-      - key: VITE_SERVER_URL
-        sync: false
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /index.html
-    headers:
-      - path: /*
-        name: X-Frame-Options
-        value: DENY
-      - path: /*
-        name: X-Content-Type-Options
-        value: nosniff
-      - path: /*
-        name: Referrer-Policy
-        value: strict-origin-when-cross-origin
-      - path: /assets/*
-        name: Cache-Control
-        value: public, max-age=31536000, immutable
