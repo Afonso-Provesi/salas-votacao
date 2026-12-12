@@ -39,10 +39,14 @@ Variáveis de ambiente: veja `apps/server/.env.example` e `apps/client/.env.exam
 
 ## Deploy no Render
 
-1. No Render, use **New → Blueprint** e aponte para este repositório (ele lê o `render.yaml`).
-2. Depois do primeiro deploy, configure:
-   - `CLIENT_ORIGIN` no serviço **salas-votacao-server** = URL do site estático;
-   - `VITE_SERVER_URL` no site **salas-votacao** = URL do servidor. Em seguida, rode um *Manual Deploy* do site.
-3. No plano free, o servidor hiberna depois de ~15 min sem uso. O app mostra "Acordando o servidor…" e a primeira conexão
-   leva até ~1 min. **Em dia de evento**, abra a sala alguns minutos antes e evite fazer deploy, porque reiniciar encerra as salas
-   (o estado fica só em memória).
+O servidor entrega o site e o tempo real na mesma URL, então **não é preciso configurar nenhuma URL ou variável**.
+
+1. Em [dashboard.render.com](https://dashboard.render.com), clique em **New → Blueprint**, conecte o GitHub e escolha este repositório.
+2. Confirme. O Render lê o `render.yaml`, faz o build e publica em `https://salas-votacao.onrender.com`
+   (ou um nome parecido, se esse já existir). Essa é a URL que você manda para os amigos.
+
+A cada push na `main`, o Render faz o deploy de novo sozinho.
+
+No plano free, o servidor hiberna depois de ~15 min sem uso, e o primeiro acesso leva até ~1 min para carregar.
+**Em dia de evento**, abra a sala alguns minutos antes e evite fazer deploy, porque reiniciar encerra as salas
+(o estado fica só em memória).

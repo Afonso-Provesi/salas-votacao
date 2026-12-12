@@ -7,6 +7,7 @@ import type { Config } from "./config.js";
 import { RoomManager } from "./domain/roomManager.js";
 import { log } from "./logger.js";
 import { registerSocketHandlers, roomKey, type IoServer } from "./transport/socketHandlers.js";
+import { createStaticHandler, resolveStaticDir } from "./static.js";
 
 export interface AppOptions {
   config: Config;
@@ -31,6 +32,18 @@ export function createApp(opts: AppOptions): App {
   const now = opts.now ?? Date.now;
   const startedAt = now();
   const allowed = new Set(config.clientOrigins);
+  const staticDir = config.serveClient ? resolveStaticDir(config.staticDir) : undefined;
+  const serveStatic = staticDir ? createStaticHandler(staticDir) : undefined;
+  if (config.serveClient) log.info(staticDir ? "static_enabled" : "static_missing", { dir: staticDir ?? config.staticDir });
+
+  /** Mesma origem: o site é servido por este próprio servidor. */
+  function sameOrigin(origin: string, host: string | undefined): boolean {
+    try {
+      return !!host && new URL(origin).host === host;
+    } catch {
+      return false;
+    }
+  }
 
   const manager = new RoomManager({
     maxRooms: config.maxRooms,
@@ -79,7 +92,7 @@ export function createApp(opts: AppOptions): App {
       send(req, res, 400, { error: "bad_request" });
       return;
     }
-    if (path === "/health" || path === "/") {
+    if (path === "/health" || (path === "/" && !serveStatic)) {
       const body: HealthResponse = { ok: true, uptime_s: Math.floor((now() - startedAt) / 1000), rooms: manager.size };
       send(req, res, 200, body);
       return;
@@ -102,6 +115,7 @@ export function createApp(opts: AppOptions): App {
       else send(req, res, 200, ev, CATALOG_CACHE);
       return;
     }
+    if (serveStatic && !path.startsWith("/api/") && !path.startsWith("/socket.io") && serveStatic(req, res, path)) return;
     send(req, res, 404, { error: "not_found" });
   }
 
@@ -127,7 +141,7 @@ export function createApp(opts: AppOptions): App {
     // WebSocket não é coberto por CORS: rejeita handshakes de origens de navegador não permitidas.
     allowRequest: (req, cb) => {
       const o = req.headers.origin;
-      if (!o || allowed.has(o)) cb(null, true);
+      if (!o || allowed.has(o) || sameOrigin(o, req.headers.host)) cb(null, true);
       else {
         log.warn("origin_rejected", { origin: o });
         cb("origin not allowed", false);

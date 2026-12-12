@@ -11,7 +11,7 @@
 | Tema | Decisão | Por quê |
 |---|---|---|
 | Linguagem | TypeScript ponta a ponta (monorepo npm workspaces) | Um único pacote `@salas/shared` define tipos, schemas e o reducer usados pelos dois lados: o contrato não diverge. |
-| Front-end | React 19 + Vite, CSS puro, site estático no Render | Sem SSR: o app é uma SPA de tempo real; o estático é grátis, fica atrás de CDN e não hiberna. |
+| Front-end | React 19 + Vite, CSS puro; o build é servido pelo próprio servidor Node | Um único serviço no Render, mesma origem: zero configuração de URL/CORS. Dá para separar em site estático depois (`SERVE_CLIENT=false` + `CLIENT_ORIGIN`/`VITE_SERVER_URL`). |
 | Back-end | Node 20+, `node:http` + Socket.IO 4, uma instância | Socket.IO traz ack com callback, salas (rooms), reconexão e heartbeat prontos; `node:http` puro basta para 3 rotas. |
 | Persistência | **Somente memória** (decisão do produto) | Uso entre amigos; o reinício do serviço encerra as salas. Eventos personalizados sobrevivem fora do servidor como **JSON exportado**. |
 | Sincronização | Snapshot na entrada + deltas versionados (`state_version`) | Sem polling. Carga única e depois só o que mudou; lacunas são detectadas e corrigidas com `room:resync`. |
@@ -27,11 +27,10 @@
 ```mermaid
 flowchart LR
   subgraph Render
-    S[Static Site<br/>apps/client/dist<br/>CDN]
-    W[Web Service Node<br/>apps/server<br/>HTTP + Socket.IO<br/>estado em memória]
+    W[Web Service Node<br/>apps/server<br/>site estático + HTTP + Socket.IO<br/>estado em memória]
   end
-  B1[Navegador do host] -- HTML/JS --> S
-  B2[Navegador do jogador] -- HTML/JS --> S
+  B1[Navegador do host] -- HTML/JS --> W
+  B2[Navegador do jogador] -- HTML/JS --> W
   B1 <-- WebSocket: snapshot + deltas --> W
   B2 <-- WebSocket: snapshot + deltas --> W
   B1 -- GET /api/catalog, /health --> W
@@ -266,13 +265,13 @@ As expirações rodam em uma **varredura periódica** (~5 s) com relógio injet�
 
 | Restrição | Adaptação |
 |---|---|
-| **Hibernação** do web service free após ~15 min sem tráfego; o primeiro acesso leva de 30 a 60 s | O cliente chama `GET /health` com *backoff* e mostra “Acordando o servidor…”. O site estático não hiberna, então a interface abre na hora. |
+| **Hibernação** do web service free após ~15 min sem tráfego; o primeiro acesso leva de 30 a 60 s | O primeiro acesso já acorda o serviço (o Render segura a requisição até ele subir); depois disso o cliente ainda confere `GET /health` antes de conectar o WebSocket. |
 | Disco efêmero / reinícios em deploy | Estado só em memória (aceito); eventos personalizados são exportados em JSON pelo host. |
 | 512 MB de RAM / CPU compartilhada | Sem processamento de imagem no servidor; limites de salas/jogadores/payload; estruturas `Map` indexadas; varredura O(salas). Estimativa: < 50 KB por sala com o TGA completo, logo 200 salas ≈ 10 MB. |
 | WebSocket atrás do proxy do Render | Suportado; o cliente usa `transports: ['websocket']` (sem *long-polling*, sem *sticky sessions*). Heartbeat do Socket.IO mantém a conexão viva. |
 | Uma instância | Requisito para estado em memória. Escalar horizontalmente exigiria Redis (adapter + estado), fora do escopo. |
 
-O blueprint `render.yaml` cria os dois serviços. Variáveis: `CLIENT_ORIGIN` (servidor) e `VITE_SERVER_URL` (cliente, em tempo de build).
+O blueprint `render.yaml` cria um único serviço, sem variáveis a configurar. Handshakes WebSocket só são aceitos da mesma origem (ou das listadas em `CLIENT_ORIGIN`).
 
 ---
 
