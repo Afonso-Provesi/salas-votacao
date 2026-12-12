@@ -5,7 +5,8 @@ Um host cria a sala e compartilha o código; os amigos entram e votam pelo celul
 a apresentação em qualquer ordem: foca uma categoria, revela os votos (os avatares aparecem sobre os indicados) e marca o vencedor.
 No final aparece o placar de acertos.
 
-- **Catálogo oficial:** The Game Awards 2026 completo (31 categorias), em `packages/shared/catalog/`.
+- **Catálogo oficial:** The Game Awards 2026 (31 categorias) e Oscar 2026 (24 categorias), em `packages/shared/catalog/`.
+- **Crawler em Python:** gera novos eventos a partir da Wikipedia, pelo terminal ou pelo GitHub Actions. Veja [tools/crawler](tools/crawler/README.md).
 - **Eventos personalizados:** editor no app, com import/export em JSON.
 - **Cédulas portáteis:** exporte seus votos e importe depois, com relatório de compatibilidade (total, parcial ou inválida).
 - **Busca fuzzy do host:** encontra categorias por nome, apelido (ex.: "goty", "trilha") ou indicado.
@@ -20,7 +21,8 @@ A arquitetura, as decisões e os riscos estão em **[docs/ARQUITETURA.md](docs/A
 packages/shared   contratos: schemas zod, protocolo Socket.IO, reducer de deltas, matching de cédulas, catálogo JSON
 apps/server       Node + Socket.IO (estado em memória)
 apps/client       React + Vite (site estático)
-render.yaml       blueprint do Render (2 serviços)
+tools/crawler     crawler Python (Wikipedia → JSON de evento)
+render.yaml       blueprint do Render (1 serviço)
 ```
 
 ## Rodando localmente

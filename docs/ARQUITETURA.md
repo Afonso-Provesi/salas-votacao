@@ -180,6 +180,14 @@ ficarão sem voto. O cliente mostra o relatório **antes** de confirmar e o serv
 
 ---
 
+### 4.3 Catálogo oficial: crawler
+
+`tools/crawler/crawler.py` (Python + BeautifulSoup) gera o JSON de evento a partir das páginas da Wikipedia, que são
+mais estáveis que os sites oficiais montados por JavaScript. O crawler roda **offline**, fora do servidor: pelo terminal
+ou por um workflow manual do GitHub Actions que abre um PR. Ele preserva IDs e imagens de execuções anteriores
+(identificadores estáveis) e o resultado é validado com o mesmo schema zod (`npm run catalog:validate`). O servidor só lê
+os JSON versionados no repositório: nenhuma requisição externa em produção.
+
 ## 5. Protocolo em tempo real
 
 ### 5.1 Ciclo

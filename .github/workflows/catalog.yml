@@ -1,0 +1,48 @@
+# Atualiza o catálogo oficial a partir da Wikipedia e abre um PR com o resultado.
+# Rode em: GitHub → Actions → "Atualizar catálogo" → Run workflow.
+# Requer: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
+name: Atualizar catálogo
+
+on:
+  workflow_dispatch:
+    inputs:
+      award:
+        description: "Premiação"
+        type: choice
+        options: [tga, oscar]
+        default: tga
+      year:
+        description: "Ano (Oscar: ano da cerimônia, ex.: 2026 = 98ª)"
+        required: true
+        default: "2026"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: pip install -r tools/crawler/requirements.txt pytest
+      - run: python -m pytest -q tools/crawler/tests
+      - run: python tools/crawler/crawler.py ${{ inputs.award }} ${{ inputs.year }}
+      - run: npm ci
+      - run: npm run catalog:validate
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: catalogo/${{ inputs.award }}-${{ inputs.year }}
+          commit-message: "catálogo: ${{ inputs.award }} ${{ inputs.year }} (Wikipedia)"
+          title: "Catálogo: ${{ inputs.award }} ${{ inputs.year }}"
+          body: |
+            Gerado automaticamente por `tools/crawler/crawler.py` a partir da Wikipedia e validado com o schema do app.
+            Confira os nomes e os indicados antes do merge.
+          add-paths: packages/shared/catalog/*.json

@@ -18,6 +18,8 @@
     "build:client": "npm run build -w apps/client",
     "start": "npm run start -w apps/server",
     "test": "npm run test -w packages/shared && npm run test -w apps/server && npm run test -w apps/client",
-    "typecheck": "npm run typecheck -w packages/shared && npm run typecheck -w apps/server && npm run typecheck -w apps/client"
+    "typecheck": "npm run typecheck -w packages/shared && npm run typecheck -w apps/server && npm run typecheck -w apps/client",
+    "catalog:validate": "tsx packages/shared/scripts/validate-catalog.ts",
+    "crawler:test": "python3 -m pytest -q tools/crawler/tests"
   }
 }
