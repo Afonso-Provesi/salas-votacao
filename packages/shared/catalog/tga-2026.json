@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "id": "tga-2026",
-  "event_version": 1,
+  "event_version": 2,
   "name": "The Game Awards",
   "edition": "2026",
-  "description": "Indicados oficiais do The Game Awards 2026 (cerimônia em 10/12/2026, Peacock Theater, Los Angeles). Players' Voice com os 5 finalistas da votação pública.",
+  "description": "Indicados oficiais do The Game Awards 2026.",
   "locale": "en",
   "official": true,
   "categories": [
@@ -17,6 +17,16 @@
       ],
       "order": 0,
       "nominees": [
+        {
+          "id": "grand-theft-auto-vi",
+          "name": "Grand Theft Auto VI",
+          "subtitle": "Rockstar Games",
+          "aliases": [
+            "GTA VI",
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
         {
           "id": "007-first-light",
           "name": "007 First Light",
@@ -35,22 +45,15 @@
           ]
         },
         {
-          "id": "grand-theft-auto-vi",
-          "name": "Grand Theft Auto VI",
-          "subtitle": "Rockstar Games",
-          "aliases": [
-            "GTA VI",
-            "GTA 6"
-          ]
-        },
-        {
           "id": "the-legend-of-zelda-ocarina-of-time",
           "name": "The Legend of Zelda: Ocarina of Time",
           "subtitle": "Nintendo",
           "aliases": [
             "Zelda",
             "Ocarina of Time",
-            "OoT"
+            "OoT",
+            "The Legend of Zelda",
+            "TLZ"
           ]
         },
         {
@@ -68,7 +71,8 @@
           "aliases": [
             "RE Requiem",
             "RE9",
-            "Resident Evil 9"
+            "Resident Evil 9",
+            "RER"
           ]
         }
       ]
@@ -83,20 +87,21 @@
       "order": 1,
       "nominees": [
         {
-          "id": "control-resonant",
-          "name": "Control Resonant",
-          "subtitle": "Remedy Entertainment",
-          "aliases": [
-            "Control 2"
-          ]
-        },
-        {
           "id": "grand-theft-auto-vi",
           "name": "Grand Theft Auto VI",
           "subtitle": "Rockstar Games",
           "aliases": [
             "GTA VI",
-            "GTA 6"
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
+        {
+          "id": "control-resonant",
+          "name": "Control Resonant",
+          "subtitle": "Remedy Entertainment",
+          "aliases": [
+            "Control 2"
           ]
         },
         {
@@ -120,7 +125,8 @@
           "aliases": [
             "RE Requiem",
             "RE9",
-            "Resident Evil 9"
+            "Resident Evil 9",
+            "RER"
           ]
         }
       ]
@@ -135,6 +141,16 @@
       "order": 2,
       "nominees": [
         {
+          "id": "grand-theft-auto-vi",
+          "name": "Grand Theft Auto VI",
+          "subtitle": "Rockstar Games",
+          "aliases": [
+            "GTA VI",
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
+        {
           "id": "007-first-light",
           "name": "007 First Light",
           "subtitle": "IO Interactive",
@@ -146,9 +162,10 @@
         {
           "id": "the-blood-of-dawnwalker",
           "name": "The Blood of Dawnwalker",
-          "subtitle": "Rebel Wolves / Bandai Namco",
+          "subtitle": "Rebel Wolves / Bandai Namco Entertainment",
           "aliases": [
-            "Dawnwalker"
+            "Dawnwalker",
+            "TBD"
           ]
         },
         {
@@ -160,22 +177,14 @@
           ]
         },
         {
-          "id": "grand-theft-auto-vi",
-          "name": "Grand Theft Auto VI",
-          "subtitle": "Rockstar Games",
-          "aliases": [
-            "GTA VI",
-            "GTA 6"
-          ]
-        },
-        {
           "id": "resident-evil-requiem",
           "name": "Resident Evil Requiem",
           "subtitle": "Capcom",
           "aliases": [
             "RE Requiem",
             "RE9",
-            "Resident Evil 9"
+            "Resident Evil 9",
+            "RER"
           ]
         }
       ]
@@ -190,6 +199,18 @@
       "order": 3,
       "nominees": [
         {
+          "id": "the-legend-of-zelda-ocarina-of-time",
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "subtitle": "Nintendo",
+          "aliases": [
+            "Zelda",
+            "Ocarina of Time",
+            "OoT",
+            "The Legend of Zelda",
+            "TLZ"
+          ]
+        },
+        {
           "id": "control-resonant",
           "name": "Control Resonant",
           "subtitle": "Remedy Entertainment",
@@ -203,15 +224,18 @@
           "subtitle": "Rockstar Games",
           "aliases": [
             "GTA VI",
-            "GTA 6"
+            "GTA 6",
+            "Grand Theft Auto 6"
           ]
         },
         {
           "id": "mouse-p-i-for-hire",
           "name": "Mouse: P.I. for Hire",
-          "subtitle": "Fumi Games / PlaySide",
+          "subtitle": "Fumi Games / PlaySide Studios",
           "aliases": [
-            "Mouse PI for Hire"
+            "Mouse PI for Hire",
+            "P.I. for Hire",
+            "Mouse"
           ]
         },
         {
@@ -220,16 +244,6 @@
           "subtitle": "S-Game",
           "aliases": [
             "PBZ"
-          ]
-        },
-        {
-          "id": "the-legend-of-zelda-ocarina-of-time",
-          "name": "The Legend of Zelda: Ocarina of Time",
-          "subtitle": "Nintendo",
-          "aliases": [
-            "Zelda",
-            "Ocarina of Time",
-            "OoT"
           ]
         }
       ]
@@ -245,21 +259,23 @@
       "order": 4,
       "nominees": [
         {
-          "id": "ace-combat-8-wings-of-theve",
-          "name": "Ace Combat 8: Wings of Theve",
-          "subtitle": "Bandai Namco Aces / Bandai Namco",
-          "aliases": [
-            "Ace Combat 8",
-            "AC8"
-          ]
-        },
-        {
           "id": "grand-theft-auto-vi",
           "name": "Grand Theft Auto VI",
           "subtitle": "Rockstar Games",
           "aliases": [
             "GTA VI",
-            "GTA 6"
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
+        {
+          "id": "ace-combat-8-wings-of-theve",
+          "name": "Ace Combat 8: Wings of Theve",
+          "subtitle": "Bandai Namco Aces / Bandai Namco Entertainment",
+          "aliases": [
+            "Ace Combat 8",
+            "AC8",
+            "Wings of Theve"
           ]
         },
         {
@@ -269,7 +285,9 @@
           "aliases": [
             "Zelda",
             "Ocarina of Time",
-            "OoT"
+            "OoT",
+            "The Legend of Zelda",
+            "TLZ"
           ]
         },
         {
@@ -298,12 +316,23 @@
       "order": 5,
       "nominees": [
         {
+          "id": "grand-theft-auto-vi",
+          "name": "Grand Theft Auto VI",
+          "subtitle": "Rockstar Games",
+          "aliases": [
+            "GTA VI",
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
+        {
           "id": "ace-combat-8-wings-of-theve",
           "name": "Ace Combat 8: Wings of Theve",
-          "subtitle": "Bandai Namco Aces / Bandai Namco",
+          "subtitle": "Bandai Namco Aces / Bandai Namco Entertainment",
           "aliases": [
             "Ace Combat 8",
-            "AC8"
+            "AC8",
+            "Wings of Theve"
           ]
         },
         {
@@ -315,22 +344,14 @@
           ]
         },
         {
-          "id": "grand-theft-auto-vi",
-          "name": "Grand Theft Auto VI",
-          "subtitle": "Rockstar Games",
-          "aliases": [
-            "GTA VI",
-            "GTA 6"
-          ]
-        },
-        {
           "id": "resident-evil-requiem",
           "name": "Resident Evil Requiem",
           "subtitle": "Capcom",
           "aliases": [
             "RE Requiem",
             "RE9",
-            "Resident Evil 9"
+            "Resident Evil 9",
+            "RER"
           ]
         },
         {
@@ -338,7 +359,8 @@
           "name": "Star Wars: Galactic Racer",
           "subtitle": "Fuse Games / Secret Mode",
           "aliases": [
-            "Galactic Racer"
+            "Galactic Racer",
+            "Star Wars"
           ]
         }
       ]
@@ -353,6 +375,14 @@
       "order": 6,
       "nominees": [
         {
+          "id": "manni-l-perez",
+          "name": "Manni L. Perez",
+          "subtitle": "Lucia Caminos — Grand Theft Auto VI",
+          "aliases": [
+            "MLP"
+          ]
+        },
+        {
           "id": "angela-santalbano",
           "name": "Angela Sant'Albano",
           "subtitle": "Grace Ashcroft — Resident Evil Requiem",
@@ -362,12 +392,6 @@
           "id": "liam-mcintyre",
           "name": "Liam McIntyre",
           "subtitle": "Wolverine / James Howlett — Marvel's Wolverine",
-          "aliases": []
-        },
-        {
-          "id": "manni-l-perez",
-          "name": "Manni L. Perez",
-          "subtitle": "Lucia Caminos — Grand Theft Auto VI",
           "aliases": []
         },
         {
@@ -385,57 +409,6 @@
       ]
     },
     {
-      "id": "innovation-in-accessibility",
-      "name": "Innovation in Accessibility",
-      "aliases": [
-        "Inovação em Acessibilidade",
-        "Acessibilidade"
-      ],
-      "order": 7,
-      "nominees": [
-        {
-          "id": "assassins-creed-black-flag-resynced",
-          "name": "Assassin's Creed Black Flag Resynced",
-          "subtitle": "Ubisoft Singapore / Ubisoft",
-          "aliases": [
-            "AC Black Flag Resynced",
-            "Black Flag"
-          ]
-        },
-        {
-          "id": "forza-horizon-6",
-          "name": "Forza Horizon 6",
-          "subtitle": "Playground Games / Xbox Game Studios",
-          "aliases": [
-            "FH6"
-          ]
-        },
-        {
-          "id": "gears-of-war-e-day",
-          "name": "Gears of War: E-Day",
-          "subtitle": "The Coalition / Xbox Game Studios",
-          "aliases": [
-            "Gears E-Day",
-            "Gears 6"
-          ]
-        },
-        {
-          "id": "marvels-wolverine",
-          "name": "Marvel's Wolverine",
-          "subtitle": "Insomniac Games / Sony Interactive Entertainment",
-          "aliases": [
-            "Wolverine"
-          ]
-        },
-        {
-          "id": "rhythm-heaven-groove",
-          "name": "Rhythm Heaven Groove",
-          "subtitle": "Nintendo",
-          "aliases": []
-        }
-      ]
-    },
-    {
       "id": "games-for-impact",
       "name": "Games for Impact",
       "aliases": [
@@ -443,7 +416,7 @@
         "Games de Impacto",
         "Impacto"
       ],
-      "order": 8,
+      "order": 7,
       "nominees": [
         {
           "id": "big-walk",
@@ -468,7 +441,10 @@
           "name": "Life Is Strange: Reunion",
           "subtitle": "Deck Nine / Square Enix",
           "aliases": [
-            "LiS Reunion"
+            "LiS Reunion",
+            "Reunion",
+            "Life Is Strange",
+            "LIS"
           ]
         },
         {
@@ -488,106 +464,6 @@
       ]
     },
     {
-      "id": "best-ongoing-game",
-      "name": "Best Ongoing Game",
-      "aliases": [
-        "Melhor Jogo Contínuo",
-        "Jogo em Andamento",
-        "Live Service"
-      ],
-      "order": 9,
-      "nominees": [
-        {
-          "id": "arc-raiders",
-          "name": "ARC Raiders",
-          "subtitle": "Embark Studios",
-          "aliases": [
-            "Arc Raiders"
-          ]
-        },
-        {
-          "id": "final-fantasy-xiv",
-          "name": "Final Fantasy XIV",
-          "subtitle": "Square Enix",
-          "aliases": [
-            "FFXIV",
-            "FF14"
-          ]
-        },
-        {
-          "id": "fortnite",
-          "name": "Fortnite",
-          "subtitle": "Epic Games",
-          "aliases": []
-        },
-        {
-          "id": "no-mans-sky",
-          "name": "No Man's Sky",
-          "subtitle": "Hello Games",
-          "aliases": [
-            "NMS"
-          ]
-        },
-        {
-          "id": "the-witcher-3-wild-hunt",
-          "name": "The Witcher 3: Wild Hunt",
-          "subtitle": "CD Projekt Red",
-          "aliases": [
-            "Witcher 3",
-            "TW3"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "best-community-support",
-      "name": "Best Community Support",
-      "aliases": [
-        "Melhor Suporte à Comunidade",
-        "Suporte à Comunidade"
-      ],
-      "order": 10,
-      "nominees": [
-        {
-          "id": "crimson-desert",
-          "name": "Crimson Desert",
-          "subtitle": "Pearl Abyss",
-          "aliases": []
-        },
-        {
-          "id": "helldivers-ii",
-          "name": "Helldivers II",
-          "subtitle": "Arrowhead / Sony Interactive Entertainment",
-          "aliases": [
-            "Helldivers 2"
-          ]
-        },
-        {
-          "id": "no-mans-sky",
-          "name": "No Man's Sky",
-          "subtitle": "Hello Games",
-          "aliases": [
-            "NMS"
-          ]
-        },
-        {
-          "id": "warframe",
-          "name": "Warframe",
-          "subtitle": "Digital Extremes",
-          "aliases": []
-        },
-        {
-          "id": "the-witcher-3-wild-hunt",
-          "name": "The Witcher 3: Wild Hunt",
-          "subtitle": "CD Projekt Red",
-          "aliases": [
-            "Witcher 3",
-            "TW3"
-          ]
-        }
-      ]
-    },
-    {
       "id": "best-independent-game",
       "name": "Best Independent Game",
       "aliases": [
@@ -595,8 +471,14 @@
         "Melhor Indie",
         "Best Indie"
       ],
-      "order": 11,
+      "order": 8,
       "nominees": [
+        {
+          "id": "mina-the-hollower",
+          "name": "Mina the Hollower",
+          "subtitle": "Yacht Club Games",
+          "aliases": []
+        },
         {
           "id": "big-walk",
           "name": "Big Walk",
@@ -622,12 +504,6 @@
           "name": "Mewgenics",
           "subtitle": "Edmund McMillen, Tyler Glaiel",
           "aliases": []
-        },
-        {
-          "id": "mina-the-hollower",
-          "name": "Mina the Hollower",
-          "subtitle": "Yacht Club Games",
-          "aliases": []
         }
       ]
     },
@@ -639,8 +515,14 @@
         "Indie de Estreia",
         "Best Debut Indie"
       ],
-      "order": 12,
+      "order": 9,
       "nominees": [
+        {
+          "id": "orbitals",
+          "name": "Orbitals",
+          "subtitle": "Shapefarm / Kepler Interactive",
+          "aliases": []
+        },
         {
           "id": "dressmaker",
           "name": "Dressmaker",
@@ -651,12 +533,6 @@
           "id": "esoteric-ebb",
           "name": "Esoteric Ebb",
           "subtitle": "Christoffer Bodegård / Raw Fury",
-          "aliases": []
-        },
-        {
-          "id": "orbitals",
-          "name": "Orbitals",
-          "subtitle": "Shapefarm / Kepler Interactive",
           "aliases": []
         },
         {
@@ -674,6 +550,111 @@
       ]
     },
     {
+      "id": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "aliases": [
+        "Melhor Jogo Contínuo",
+        "Jogo em Andamento",
+        "Live Service"
+      ],
+      "order": 10,
+      "nominees": [
+        {
+          "id": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "subtitle": "CD Projekt Red",
+          "aliases": [
+            "Witcher 3",
+            "TW3",
+            "Wild Hunt",
+            "The Witcher 3"
+          ]
+        },
+        {
+          "id": "arc-raiders",
+          "name": "ARC Raiders",
+          "subtitle": "Embark Studios",
+          "aliases": [
+            "Arc Raiders"
+          ]
+        },
+        {
+          "id": "final-fantasy-xiv",
+          "name": "Final Fantasy XIV",
+          "subtitle": "Square Enix",
+          "aliases": [
+            "FFXIV",
+            "FF14",
+            "FFX"
+          ]
+        },
+        {
+          "id": "fortnite",
+          "name": "Fortnite",
+          "subtitle": "Epic Games",
+          "aliases": []
+        },
+        {
+          "id": "no-mans-sky",
+          "name": "No Man's Sky",
+          "subtitle": "Hello Games",
+          "aliases": [
+            "NMS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-community-support",
+      "name": "Best Community Support",
+      "aliases": [
+        "Melhor Suporte à Comunidade",
+        "Suporte à Comunidade"
+      ],
+      "order": 11,
+      "nominees": [
+        {
+          "id": "crimson-desert",
+          "name": "Crimson Desert",
+          "subtitle": "Pearl Abyss",
+          "aliases": []
+        },
+        {
+          "id": "helldivers-ii",
+          "name": "Helldivers II",
+          "subtitle": "Arrowhead Game Studios / Sony Interactive Entertainment",
+          "aliases": [
+            "Helldivers 2"
+          ]
+        },
+        {
+          "id": "no-mans-sky",
+          "name": "No Man's Sky",
+          "subtitle": "Hello Games",
+          "aliases": [
+            "NMS"
+          ]
+        },
+        {
+          "id": "warframe",
+          "name": "Warframe",
+          "subtitle": "Digital Extremes",
+          "aliases": []
+        },
+        {
+          "id": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "subtitle": "CD Projekt Red",
+          "aliases": [
+            "Witcher 3",
+            "TW3",
+            "Wild Hunt",
+            "The Witcher 3"
+          ]
+        }
+      ]
+    },
+    {
       "id": "best-mobile-game",
       "name": "Best Mobile Game",
       "aliases": [
@@ -681,14 +662,23 @@
         "Melhor Jogo para Celular",
         "Mobile"
       ],
-      "order": 13,
+      "order": 12,
       "nominees": [
+        {
+          "id": "where-winds-meet",
+          "name": "Where Winds Meet",
+          "subtitle": "Everstone Studio / NetEase Games",
+          "aliases": [
+            "WWM"
+          ]
+        },
         {
           "id": "arknights-endfield",
           "name": "Arknights: Endfield",
           "subtitle": "Hypergryph / Gryphline",
           "aliases": [
-            "Endfield"
+            "Endfield",
+            "Arknights"
           ]
         },
         {
@@ -696,7 +686,8 @@
           "name": "Monster Hunter Outlanders",
           "subtitle": "TiMi Studio Group / Level Infinite",
           "aliases": [
-            "MH Outlanders"
+            "MH Outlanders",
+            "MHO"
           ]
         },
         {
@@ -714,28 +705,30 @@
           "aliases": [
             "Pokemon Champions"
           ]
-        },
-        {
-          "id": "where-winds-meet",
-          "name": "Where Winds Meet",
-          "subtitle": "Everstone Studio / NetEase Games",
-          "aliases": [
-            "WWM"
-          ]
         }
       ]
     },
     {
       "id": "best-vr-ar-game",
-      "name": "Best VR/AR Game",
+      "name": "Best VR / AR Game",
       "aliases": [
         "Melhor Jogo de VR/AR",
         "Melhor Jogo de Realidade Virtual",
         "VR/AR",
         "Best VR / AR Game"
       ],
-      "order": 14,
+      "order": 13,
       "nominees": [
+        {
+          "id": "little-nightmares-vr-altered-echoes",
+          "name": "Little Nightmares VR: Altered Echoes",
+          "subtitle": "Iconik / Bandai Namco Entertainment",
+          "aliases": [
+            "Little Nightmares VR",
+            "Altered Echoes",
+            "LNV"
+          ]
+        },
         {
           "id": "forefront",
           "name": "Forefront",
@@ -751,20 +744,14 @@
           ]
         },
         {
-          "id": "little-nightmares-vr-altered-echoes",
-          "name": "Little Nightmares VR: Altered Echoes",
-          "subtitle": "Iconik / Bandai Namco",
-          "aliases": [
-            "Little Nightmares VR"
-          ]
-        },
-        {
           "id": "teenage-mutant-ninja-turtles-empire-city",
           "name": "Teenage Mutant Ninja Turtles: Empire City",
           "subtitle": "Cortopia Studios / Beyond Frames",
           "aliases": [
             "TMNT: Empire City",
-            "TMNT"
+            "TMNT",
+            "Empire City",
+            "Teenage Mutant Ninja Turtles"
           ]
         },
         {
@@ -772,7 +759,8 @@
           "name": "Thief VR: Legacy of Shadow",
           "subtitle": "Maze Theory / Vertigo Games",
           "aliases": [
-            "Thief VR"
+            "Thief VR",
+            "Legacy of Shadow"
           ]
         }
       ]
@@ -784,15 +772,24 @@
         "Melhor Jogo de Ação",
         "Ação"
       ],
-      "order": 15,
+      "order": 14,
       "nominees": [
+        {
+          "id": "phantom-blade-zero",
+          "name": "Phantom Blade Zero",
+          "subtitle": "S-Game",
+          "aliases": [
+            "PBZ"
+          ]
+        },
         {
           "id": "ace-combat-8-wings-of-theve",
           "name": "Ace Combat 8: Wings of Theve",
-          "subtitle": "Bandai Namco Aces / Bandai Namco",
+          "subtitle": "Bandai Namco Aces / Bandai Namco Entertainment",
           "aliases": [
             "Ace Combat 8",
-            "AC8"
+            "AC8",
+            "Wings of Theve"
           ]
         },
         {
@@ -801,7 +798,9 @@
           "subtitle": "The Coalition / Xbox Game Studios",
           "aliases": [
             "Gears E-Day",
-            "Gears 6"
+            "Gears 6",
+            "E-Day",
+            "Gears of War"
           ]
         },
         {
@@ -809,15 +808,8 @@
           "name": "Onimusha: Way of the Sword",
           "subtitle": "Capcom",
           "aliases": [
-            "Onimusha"
-          ]
-        },
-        {
-          "id": "phantom-blade-zero",
-          "name": "Phantom Blade Zero",
-          "subtitle": "S-Game",
-          "aliases": [
-            "PBZ"
+            "Onimusha",
+            "Way of the Sword"
           ]
         },
         {
@@ -830,14 +822,24 @@
     },
     {
       "id": "best-action-adventure-game",
-      "name": "Best Action/Adventure Game",
+      "name": "Best Action / Adventure Game",
       "aliases": [
         "Melhor Jogo de Ação e Aventura",
         "Ação/Aventura",
         "Best Action / Adventure Game"
       ],
-      "order": 16,
+      "order": 15,
       "nominees": [
+        {
+          "id": "grand-theft-auto-vi",
+          "name": "Grand Theft Auto VI",
+          "subtitle": "Rockstar Games",
+          "aliases": [
+            "GTA VI",
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
         {
           "id": "007-first-light",
           "name": "007 First Light",
@@ -856,22 +858,15 @@
           ]
         },
         {
-          "id": "grand-theft-auto-vi",
-          "name": "Grand Theft Auto VI",
-          "subtitle": "Rockstar Games",
-          "aliases": [
-            "GTA VI",
-            "GTA 6"
-          ]
-        },
-        {
           "id": "the-legend-of-zelda-ocarina-of-time",
           "name": "The Legend of Zelda: Ocarina of Time",
           "subtitle": "Nintendo",
           "aliases": [
             "Zelda",
             "Ocarina of Time",
-            "OoT"
+            "OoT",
+            "The Legend of Zelda",
+            "TLZ"
           ]
         },
         {
@@ -887,27 +882,29 @@
           "aliases": [
             "RE Requiem",
             "RE9",
-            "Resident Evil 9"
+            "Resident Evil 9",
+            "RER"
           ]
         }
       ]
     },
     {
       "id": "best-rpg",
-      "name": "Best RPG",
+      "name": "Best Role Playing Game",
       "aliases": [
         "Best Role Playing Game",
         "Melhor RPG",
         "RPG"
       ],
-      "order": 17,
+      "order": 16,
       "nominees": [
         {
           "id": "the-blood-of-dawnwalker",
           "name": "The Blood of Dawnwalker",
-          "subtitle": "Rebel Wolves / Bandai Namco",
+          "subtitle": "Rebel Wolves / Bandai Namco Entertainment",
           "aliases": [
-            "Dawnwalker"
+            "Dawnwalker",
+            "TBD"
           ]
         },
         {
@@ -915,7 +912,8 @@
           "name": "Final Fantasy Resonance",
           "subtitle": "Lancarse / Square Enix",
           "aliases": [
-            "FF Resonance"
+            "FF Resonance",
+            "FFR"
           ]
         },
         {
@@ -933,7 +931,9 @@
           "subtitle": "Capcom",
           "aliases": [
             "Monster Hunter Stories 3",
-            "MHS3"
+            "MHS3",
+            "Twisted Reflection",
+            "MHS"
           ]
         },
         {
@@ -941,7 +941,8 @@
           "name": "Trails in the Sky 2nd Chapter",
           "subtitle": "Nihon Falcom / GungHo Online Entertainment",
           "aliases": [
-            "Trails in the Sky SC"
+            "Trails in the Sky SC",
+            "TSC"
           ]
         }
       ]
@@ -953,8 +954,19 @@
         "Melhor Jogo de Luta",
         "Luta"
       ],
-      "order": 18,
+      "order": 17,
       "nominees": [
+        {
+          "id": "marvel-tokon-fighting-souls",
+          "name": "Marvel Tōkon: Fighting Souls",
+          "subtitle": "Arc System Works / Sony Interactive Entertainment",
+          "aliases": [
+            "Marvel Tokon",
+            "Tokon",
+            "Fighting Souls",
+            "Marvel Tōkon"
+          ]
+        },
         {
           "id": "2xko",
           "name": "2XKO",
@@ -966,7 +978,8 @@
           "name": "Avatar Legends: The Fighting Game",
           "subtitle": "Gameplay Group International / Paramount Games Studio",
           "aliases": [
-            "Avatar Legends"
+            "Avatar Legends",
+            "The Fighting Game"
           ]
         },
         {
@@ -976,20 +989,14 @@
           "aliases": []
         },
         {
-          "id": "marvel-tokon-fighting-souls",
-          "name": "Marvel Tōkon: Fighting Souls",
-          "subtitle": "Arc System Works / Sony Interactive Entertainment",
-          "aliases": [
-            "Marvel Tokon",
-            "Tokon"
-          ]
-        },
-        {
           "id": "my-hero-academia-alls-justice",
           "name": "My Hero Academia: All's Justice",
           "subtitle": "Byking / Bandai Namco Entertainment",
           "aliases": [
-            "MHA All's Justice"
+            "MHA All's Justice",
+            "All's Justice",
+            "My Hero Academia",
+            "MHA"
           ]
         }
       ]
@@ -1002,8 +1009,17 @@
         "Jogo Família",
         "Família"
       ],
-      "order": 19,
+      "order": 18,
       "nominees": [
+        {
+          "id": "pokemon-pokopia",
+          "name": "Pokémon Pokopia",
+          "subtitle": "Game Freak, Omega Force / Nintendo",
+          "aliases": [
+            "Pokemon Pokopia",
+            "Pokopia"
+          ]
+        },
         {
           "id": "big-walk",
           "name": "Big Walk",
@@ -1015,7 +1031,8 @@
           "name": "Lego Batman: Legacy of the Dark Knight",
           "subtitle": "TT Games / Warner Bros. Games",
           "aliases": [
-            "Lego Batman"
+            "Lego Batman",
+            "Legacy of the Dark Knight"
           ]
         },
         {
@@ -1023,9 +1040,31 @@
           "name": "Nintendo Switch Sports Resort",
           "subtitle": "Nintendo",
           "aliases": [
-            "Switch Sports Resort"
+            "Switch Sports Resort",
+            "NSSR"
           ]
         },
+        {
+          "id": "yoshi-and-the-mysterious-book",
+          "name": "Yoshi and the Mysterious Book",
+          "subtitle": "Good-Feel / Nintendo",
+          "aliases": [
+            "Yoshi",
+            "YMB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-sim-strategy-game",
+      "name": "Best Sim / Strategy Game",
+      "aliases": [
+        "Melhor Jogo de Simulação/Estratégia",
+        "Simulação/Estratégia",
+        "Best Sim / Strategy Game"
+      ],
+      "order": 19,
+      "nominees": [
         {
           "id": "pokemon-pokopia",
           "name": "Pokémon Pokopia",
@@ -1035,26 +1074,6 @@
             "Pokopia"
           ]
         },
-        {
-          "id": "yoshi-and-the-mysterious-book",
-          "name": "Yoshi and the Mysterious Book",
-          "subtitle": "Good-Feel / Nintendo",
-          "aliases": [
-            "Yoshi"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "best-sim-strategy-game",
-      "name": "Best Sim/Strategy Game",
-      "aliases": [
-        "Melhor Jogo de Simulação/Estratégia",
-        "Simulação/Estratégia",
-        "Best Sim / Strategy Game"
-      ],
-      "order": 20,
-      "nominees": [
         {
           "id": "mewgenics",
           "name": "Mewgenics",
@@ -1066,15 +1085,6 @@
           "name": "Planet Zoo 2",
           "subtitle": "Frontier Developments",
           "aliases": []
-        },
-        {
-          "id": "pokemon-pokopia",
-          "name": "Pokémon Pokopia",
-          "subtitle": "Game Freak, Omega Force / Nintendo",
-          "aliases": [
-            "Pokemon Pokopia",
-            "Pokopia"
-          ]
         },
         {
           "id": "slay-the-spire-ii",
@@ -1090,28 +1100,39 @@
           "name": "Star Wars Zero Company",
           "subtitle": "Bit Reactor / Electronic Arts",
           "aliases": [
-            "Zero Company"
+            "Zero Company",
+            "SWZC"
           ]
         }
       ]
     },
     {
       "id": "best-sports-racing-game",
-      "name": "Best Sports/Racing Game",
+      "name": "Best Sports / Racing Game",
       "aliases": [
         "Melhor Jogo de Esporte/Corrida",
         "Esporte/Corrida",
         "Best Sports / Racing Game"
       ],
-      "order": 21,
+      "order": 20,
       "nominees": [
+        {
+          "id": "star-wars-galactic-racer",
+          "name": "Star Wars: Galactic Racer",
+          "subtitle": "Fuse Games / Secret Mode",
+          "aliases": [
+            "Galactic Racer",
+            "Star Wars"
+          ]
+        },
         {
           "id": "ea-sports-fc-27",
           "name": "EA Sports FC 27",
           "subtitle": "EA Vancouver, EA Romania / Electronic Arts",
           "aliases": [
             "FC 27",
-            "FIFA 27"
+            "FIFA 27",
+            "ESF 27"
           ]
         },
         {
@@ -1127,7 +1148,8 @@
           "name": "Nintendo Switch Sports Resort",
           "subtitle": "Nintendo",
           "aliases": [
-            "Switch Sports Resort"
+            "Switch Sports Resort",
+            "NSSR"
           ]
         },
         {
@@ -1135,14 +1157,6 @@
           "name": "Screamer",
           "subtitle": "Milestone",
           "aliases": []
-        },
-        {
-          "id": "star-wars-galactic-racer",
-          "name": "Star Wars: Galactic Racer",
-          "subtitle": "Fuse Games / Secret Mode",
-          "aliases": [
-            "Galactic Racer"
-          ]
         }
       ]
     },
@@ -1153,7 +1167,7 @@
         "Melhor Jogo Multiplayer",
         "Multiplayer"
       ],
-      "order": 22,
+      "order": 21,
       "nominees": [
         {
           "id": "big-walk",
@@ -1167,7 +1181,9 @@
           "subtitle": "Infinity Ward / Activision",
           "aliases": [
             "CoD MW4",
-            "MW4"
+            "MW4",
+            "Modern Warfare 4",
+            "Call of Duty"
           ]
         },
         {
@@ -1176,7 +1192,9 @@
           "subtitle": "The Coalition / Xbox Game Studios",
           "aliases": [
             "Gears E-Day",
-            "Gears 6"
+            "Gears 6",
+            "E-Day",
+            "Gears of War"
           ]
         },
         {
@@ -1200,55 +1218,113 @@
       ]
     },
     {
-      "id": "best-adaptation",
-      "name": "Best Adaptation",
+      "id": "innovation-in-accessibility",
+      "name": "Innovation in Accessibility",
       "aliases": [
-        "Melhor Adaptação",
-        "Adaptação"
+        "Inovação em Acessibilidade",
+        "Acessibilidade"
+      ],
+      "order": 22,
+      "nominees": [
+        {
+          "id": "marvels-wolverine",
+          "name": "Marvel's Wolverine",
+          "subtitle": "Insomniac Games / Sony Interactive Entertainment",
+          "aliases": [
+            "Wolverine"
+          ]
+        },
+        {
+          "id": "assassins-creed-black-flag-resynced",
+          "name": "Assassin's Creed Black Flag Resynced",
+          "subtitle": "Ubisoft Singapore / Ubisoft",
+          "aliases": [
+            "AC Black Flag Resynced",
+            "Black Flag",
+            "ACBFR"
+          ]
+        },
+        {
+          "id": "forza-horizon-6",
+          "name": "Forza Horizon 6",
+          "subtitle": "Playground Games / Xbox Game Studios",
+          "aliases": [
+            "FH6"
+          ]
+        },
+        {
+          "id": "gears-of-war-e-day",
+          "name": "Gears of War: E-Day",
+          "subtitle": "The Coalition / Xbox Game Studios",
+          "aliases": [
+            "Gears E-Day",
+            "Gears 6",
+            "E-Day",
+            "Gears of War"
+          ]
+        },
+        {
+          "id": "rhythm-heaven-groove",
+          "name": "Rhythm Heaven Groove",
+          "subtitle": "Nintendo",
+          "aliases": [
+            "RHG"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "most-anticipated-game",
+      "name": "Most Anticipated Game",
+      "aliases": [
+        "Jogo Mais Aguardado",
+        "Mais Aguardado"
       ],
       "order": 23,
       "nominees": [
         {
-          "id": "cyberpunk-edgerunners-2",
-          "name": "Cyberpunk: Edgerunners 2",
-          "subtitle": "Trigger, CD Projekt Red / Netflix",
+          "id": "the-witcher-iv",
+          "name": "The Witcher IV",
+          "subtitle": "CD Projekt Red",
           "aliases": [
-            "Edgerunners 2"
+            "Witcher 4",
+            "TW4",
+            "The Witcher 4"
           ]
         },
         {
-          "id": "fallout-season-2",
-          "name": "Fallout (Season 2)",
-          "subtitle": "Kilter Films, Bethesda Game Studios / Amazon MGM Studios",
+          "id": "fable",
+          "name": "Fable",
+          "subtitle": "Playground Games / Xbox Game Studios",
+          "aliases": []
+        },
+        {
+          "id": "final-fantasy-vii-revelation",
+          "name": "Final Fantasy VII Revelation",
+          "subtitle": "Square Enix",
           "aliases": [
-            "Fallout Season 2",
-            "Fallout 2ª temporada"
+            "FF7 Revelation",
+            "FFVII Revelation",
+            "Final Fantasy 7 Revelation",
+            "FFR VII"
           ]
         },
         {
-          "id": "mortal-kombat-ii",
-          "name": "Mortal Kombat II",
-          "subtitle": "New Line Cinema, Atomic Monster / Warner Bros. Pictures",
+          "id": "god-of-war-laufey",
+          "name": "God of War Laufey",
+          "subtitle": "Santa Monica Studio / Sony Interactive Entertainment",
           "aliases": [
-            "Mortal Kombat 2",
-            "MK2"
+            "GoW Laufey",
+            "GWL"
           ]
         },
         {
-          "id": "resident-evil-film",
-          "name": "Resident Evil",
-          "subtitle": "Constantin Film, PlayStation Productions / Columbia Pictures",
+          "id": "resident-evil-veronica",
+          "name": "Resident Evil Veronica",
+          "subtitle": "Capcom",
           "aliases": [
-            "Resident Evil (filme)"
-          ]
-        },
-        {
-          "id": "the-super-mario-galaxy-movie",
-          "name": "The Super Mario Galaxy Movie",
-          "subtitle": "Illumination, Nintendo / Universal Pictures",
-          "aliases": [
-            "Super Mario Galaxy: O Filme",
-            "Mario Galaxy Movie"
+            "RE Veronica",
+            "REV"
           ]
         }
       ]
@@ -1266,36 +1342,40 @@
         {
           "id": "a-dream-of-silence-revamped",
           "name": "A Dream of Silence ReVamped",
-          "subtitle": "Lizardpunk — Baldur's Gate 3",
+          "subtitle": "Lizardphunk (Baldur's Gate 3)",
           "aliases": [
-            "A Dream of Silence: Revamped"
+            "A Dream of Silence: Revamped",
+            "ADSR"
           ]
         },
         {
           "id": "create-aeronautics",
           "name": "Create Aeronautics",
-          "subtitle": "Simulated Team — Minecraft",
+          "subtitle": "Simulated Team (Minecraft)",
           "aliases": []
         },
         {
           "id": "nopixel-v",
-          "name": "NoPixel V",
-          "subtitle": "NoPixel Studios — Grand Theft Auto Online",
+          "name": "nopixel V",
+          "subtitle": "Nopixel Studios (Grand Theft Auto Online)",
           "aliases": [
             "nopixel V",
-            "NoPixel"
+            "NoPixel",
+            "nopixel 5"
           ]
         },
         {
           "id": "star-wars-droid-tycoon",
           "name": "Star Wars Droid Tycoon",
-          "subtitle": "FOAD — Fortnite",
-          "aliases": []
+          "subtitle": "FOAD (Fortnite)",
+          "aliases": [
+            "SWDT"
+          ]
         },
         {
           "id": "ttk",
           "name": "TTK",
-          "subtitle": "Sable Digital — Roblox",
+          "subtitle": "Sable Digital (Roblox)",
           "aliases": [
             "TTK Testing"
           ]
@@ -1303,91 +1383,117 @@
       ]
     },
     {
-      "id": "most-anticipated-game",
-      "name": "Most Anticipated Game",
+      "id": "players-voice",
+      "name": "Players' Voice",
       "aliases": [
-        "Jogo Mais Aguardado",
-        "Mais Aguardado"
+        "Voz dos Jogadores",
+        "Escolha do Público",
+        "Players Voice"
       ],
       "order": 25,
       "nominees": [
         {
-          "id": "fable",
-          "name": "Fable",
-          "subtitle": "Playground Games / Xbox Game Studios",
+          "id": "grand-theft-auto-vi",
+          "name": "Grand Theft Auto VI",
+          "subtitle": "Rockstar Games",
+          "aliases": [
+            "GTA VI",
+            "GTA 6",
+            "Grand Theft Auto 6"
+          ]
+        },
+        {
+          "id": "the-legend-of-zelda-ocarina-of-time",
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "subtitle": "Nintendo",
+          "aliases": [
+            "Zelda",
+            "Ocarina of Time",
+            "OoT",
+            "The Legend of Zelda",
+            "TLZ"
+          ]
+        },
+        {
+          "id": "pragmata",
+          "name": "Pragmata",
+          "subtitle": "Capcom",
           "aliases": []
         },
         {
-          "id": "final-fantasy-vii-revelation",
-          "name": "Final Fantasy VII Revelation",
-          "subtitle": "Square Enix",
-          "aliases": [
-            "FF7 Revelation",
-            "FFVII Revelation"
-          ]
-        },
-        {
-          "id": "god-of-war-laufey",
-          "name": "God of War Laufey",
-          "subtitle": "Santa Monica Studio / Sony Interactive Entertainment",
-          "aliases": [
-            "GoW Laufey"
-          ]
-        },
-        {
-          "id": "resident-evil-veronica",
-          "name": "Resident Evil Veronica",
+          "id": "resident-evil-requiem",
+          "name": "Resident Evil Requiem",
           "subtitle": "Capcom",
           "aliases": [
-            "RE Veronica"
+            "RE Requiem",
+            "RE9",
+            "Resident Evil 9",
+            "RER"
           ]
         },
         {
-          "id": "the-witcher-iv",
-          "name": "The Witcher IV",
-          "subtitle": "CD Projekt Red",
+          "id": "wuthering-waves",
+          "name": "Wuthering Waves",
+          "subtitle": "Kuro Games",
           "aliases": [
-            "Witcher 4",
-            "TW4"
+            "WuWa"
           ]
         }
       ]
     },
     {
-      "id": "content-creator-of-the-year",
-      "name": "Content Creator of the Year",
+      "id": "best-adaptation",
+      "name": "Best Adaptation",
       "aliases": [
-        "Criador de Conteúdo do Ano",
-        "Criador de Conteúdo"
+        "Melhor Adaptação",
+        "Adaptação"
       ],
       "order": 26,
       "nominees": [
         {
-          "id": "cdawg",
-          "name": "CDawg",
-          "aliases": []
-        },
-        {
-          "id": "cellbit",
-          "name": "Cellbit",
-          "aliases": []
-        },
-        {
-          "id": "ishowspeed",
-          "name": "IShowSpeed",
+          "id": "resident-evil-film",
+          "name": "Resident Evil",
+          "subtitle": "feature film — Constantin Film, PlayStation Productions / Columbia Pictures; based on Resident Evil by Capcom",
           "aliases": [
-            "Speed"
+            "Resident Evil (filme)"
           ]
         },
         {
-          "id": "lilsimsie",
-          "name": "lilsimsie",
-          "aliases": []
+          "id": "cyberpunk-edgerunners-2",
+          "name": "Cyberpunk: Edgerunners 2",
+          "subtitle": "anime series — Trigger, CD Projekt Red / Netflix; based on Cyberpunk 2077 by CD Projekt Red",
+          "aliases": [
+            "Edgerunners 2",
+            "Cyberpunk"
+          ]
         },
         {
-          "id": "ohnepixel",
-          "name": "OhnePixel",
-          "aliases": []
+          "id": "fallout-season-2",
+          "name": "Fallout season 2",
+          "subtitle": "television series — Kilter Films, Bethesda Game Studios / Amazon MGM Studios; based on Fallout by Bethesda Softworks",
+          "aliases": [
+            "Fallout Season 2",
+            "Fallout 2ª temporada"
+          ]
+        },
+        {
+          "id": "mortal-kombat-ii",
+          "name": "Mortal Kombat II",
+          "subtitle": "feature film — New Line Cinema, Atomic Monster / Warner Bros. Pictures; based on Mortal Kombat by Midway Games",
+          "aliases": [
+            "Mortal Kombat 2",
+            "MK2"
+          ]
+        },
+        {
+          "id": "the-super-mario-galaxy-movie",
+          "name": "The Super Mario Galaxy Movie",
+          "subtitle": "animated film — Illumination, Nintendo / Universal Pictures; based on Mario by Nintendo",
+          "aliases": [
+            "Super Mario Galaxy: O Filme",
+            "Mario Galaxy Movie",
+            "TSMGM"
+          ]
         }
       ]
     },
@@ -1400,6 +1506,14 @@
       ],
       "order": 27,
       "nominees": [
+        {
+          "id": "league-of-legends",
+          "name": "League of Legends",
+          "subtitle": "Riot Games",
+          "aliases": [
+            "LoL"
+          ]
+        },
         {
           "id": "counter-strike-2",
           "name": "Counter-Strike 2",
@@ -1415,19 +1529,13 @@
           "aliases": []
         },
         {
-          "id": "league-of-legends",
-          "name": "League of Legends",
-          "subtitle": "Riot Games",
-          "aliases": [
-            "LoL"
-          ]
-        },
-        {
           "id": "mobile-legends-bang-bang",
           "name": "Mobile Legends: Bang Bang",
           "subtitle": "Moonton",
           "aliases": [
-            "MLBB"
+            "MLBB",
+            "Bang Bang",
+            "Mobile Legends"
           ]
         },
         {
@@ -1450,9 +1558,17 @@
       "order": 28,
       "nominees": [
         {
+          "id": "yatoro",
+          "name": "Yatoro",
+          "subtitle": "Ilya Mulyarchuk (Team Spirit)",
+          "aliases": [
+            "Ilya \"Yatoro\" Mulyarchuk"
+          ]
+        },
+        {
           "id": "chovy",
           "name": "Chovy",
-          "subtitle": "Jung Ji-hoon — Gen.G",
+          "subtitle": "Jung Ji-hoon (Gen.G)",
           "aliases": [
             "Jung \"Chovy\" Ji-hoon"
           ]
@@ -1460,7 +1576,7 @@
         {
           "id": "donk",
           "name": "donk",
-          "subtitle": "Danil Kryshkovets — Team Spirit",
+          "subtitle": "Danil Kryshkovets (Team Spirit)",
           "aliases": [
             "Danil \"donk\" Kryshkovets"
           ]
@@ -1468,23 +1584,15 @@
         {
           "id": "erde",
           "name": "erde",
-          "subtitle": "Roberto Lobos — LOUD",
+          "subtitle": "Roberto Lobos (Loud)",
           "aliases": [
             "Roberto \"erde\" Lobos"
           ]
         },
         {
-          "id": "yatoro",
-          "name": "Yatoro",
-          "subtitle": "Ilya Mulyarchuk — Team Spirit",
-          "aliases": [
-            "Ilya \"Yatoro\" Mulyarchuk"
-          ]
-        },
-        {
           "id": "zywoo",
           "name": "ZywOo",
-          "subtitle": "Mathieu Herbaut — Team Vitality",
+          "subtitle": "Mathieu Herbaut (Team Vitality)",
           "aliases": [
             "Mathieu \"ZywOo\" Herbaut"
           ]
@@ -1502,6 +1610,14 @@
       "order": 29,
       "nominees": [
         {
+          "id": "team-vitality",
+          "name": "Team Vitality",
+          "subtitle": "Counter-Strike 2",
+          "aliases": [
+            "Vitality"
+          ]
+        },
+        {
           "id": "gen-g",
           "name": "Gen.G",
           "subtitle": "League of Legends",
@@ -1509,7 +1625,7 @@
         },
         {
           "id": "loud",
-          "name": "LOUD",
+          "name": "Loud",
           "subtitle": "Valorant",
           "aliases": []
         },
@@ -1534,69 +1650,44 @@
           "name": "Team Spirit",
           "subtitle": "Dota 2",
           "aliases": []
-        },
-        {
-          "id": "team-vitality",
-          "name": "Team Vitality",
-          "subtitle": "Counter-Strike 2",
-          "aliases": [
-            "Vitality"
-          ]
         }
       ]
     },
     {
-      "id": "players-voice",
-      "name": "Players' Voice",
+      "id": "content-creator-of-the-year",
+      "name": "Content Creator of the Year",
       "aliases": [
-        "Voz dos Jogadores",
-        "Escolha do Público",
-        "Players Voice"
+        "Criador de Conteúdo do Ano",
+        "Criador de Conteúdo"
       ],
       "order": 30,
       "nominees": [
         {
-          "id": "grand-theft-auto-vi",
-          "name": "Grand Theft Auto VI",
-          "subtitle": "Rockstar Games",
+          "id": "ishowspeed",
+          "name": "IShowSpeed",
           "aliases": [
-            "GTA VI",
-            "GTA 6"
+            "Speed"
           ]
         },
         {
-          "id": "pragmata",
-          "name": "Pragmata",
-          "subtitle": "Capcom",
+          "id": "cdawg",
+          "name": "CDawg",
           "aliases": []
         },
         {
-          "id": "resident-evil-requiem",
-          "name": "Resident Evil Requiem",
-          "subtitle": "Capcom",
-          "aliases": [
-            "RE Requiem",
-            "RE9",
-            "Resident Evil 9"
-          ]
+          "id": "cellbit",
+          "name": "Cellbit",
+          "aliases": []
         },
         {
-          "id": "the-legend-of-zelda-ocarina-of-time",
-          "name": "The Legend of Zelda: Ocarina of Time",
-          "subtitle": "Nintendo",
-          "aliases": [
-            "Zelda",
-            "Ocarina of Time",
-            "OoT"
-          ]
+          "id": "lilsimsie",
+          "name": "lilsimsie",
+          "aliases": []
         },
         {
-          "id": "wuthering-waves",
-          "name": "Wuthering Waves",
-          "subtitle": "Kuro Games",
-          "aliases": [
-            "WuWa"
-          ]
+          "id": "ohnepixel",
+          "name": "OhnePixel",
+          "aliases": []
         }
       ]
     }
